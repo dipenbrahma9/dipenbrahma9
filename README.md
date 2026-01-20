@@ -1,16 +1,11 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Dipen Brahma</h1>
+<h3 align="center">A passionate frontend developer from India</h3>
 
-<!--
-**dipenbrahma9/dipenbrahma9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://instagram.com/n_.dipen_dipen.8" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="n_.dipen_dipen.8" height="30" width="40" /></a>
+<a href="https://www.youtube.com/c/dipen_brahma" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="dipen_brahma" height="30" width="40" /></a>
+<a href="https://discord.gg/EsJHxGRpuR" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="EsJHxGRpuR" height="30" width="40" /></a>
+ 
+<a href="/https://dipenbrahma.gt.tc" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/rss.svg" alt="https://dipenbrahma.gt.tc" height="30" width="40" /></a>
+</p>
