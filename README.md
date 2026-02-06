@@ -7,5 +7,5 @@
 <a href="https://www.youtube.com/c/dipen_brahma" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="dipen_brahma" height="30" width="40" /></a>
 <a href="https://discord.gg/EsJHxGRpuR" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="EsJHxGRpuR" height="30" width="40" /></a>
  
-<a href="https://dipenbrahma.gt.tc" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/website.svg" alt="https://dipenbrahma.gt.tc" height="30" width="40" /></a>
+<a href="https://dipenbrahma.fwh.is/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/website.svg" alt="https://dipenbrahma.fwh.is/" height="30" width="40" /></a>
 </p>
